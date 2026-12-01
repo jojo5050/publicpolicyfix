@@ -1,0 +1,2 @@
+int? userid;
+String? profilePic;

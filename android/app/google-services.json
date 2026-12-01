@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292853672797",
+    "project_id": "appf-project",
+    "storage_bucket": "appf-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292853672797:android:9e2ef025de2564ebf456b4",
+        "android_client_info": {
+          "package_name": "com.africa.publicpolicyfix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQeP7jO-C0Wm5FxEHcWTbhgcsWXk2I9Wg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
